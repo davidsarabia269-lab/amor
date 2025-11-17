@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta para Manuela</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="corazones">
+        <div>💖</div>
+        <div>❤️</div>
+        <div>💕</div>
+        <div>💗</div>
+        <div>💞</div>
+    </div>
+
+    <div class="carta animar">
+        <h1>Para ti, Manuela ❤️</h1>
+        <p>
+            Mi amor... Desde que entraste a mi vida todo cambió.  
+            Tu alegría, tu ternura y tu forma de ver el mundo,  
+            hacen que todo tenga más color, más vida, más brillo.
+        </p>
+
+        <p>
+            Eres mi lugar seguro, mi motivación,  
+            y el abrazo más bonito que la vida me ha dado.  
+            Tus palabras me alegran, tus ojos me inspiran,  
+            y tu corazón me enamora sin descanso.
+        </p>
+
+        <p>
+            Ojalá esto que siento pudiera escribirse con luces en el cielo,  
+            pero mientras tanto, te lo dejo aquí en palabras:  
+            Te quiero, mucho más de lo que puedo decir.
+        </p>
+
+        <p class="firma">
+            Con todo mi amor,  
+            <br>
+            David 💌
+        </p>
+    </div>
+
+    <div class="respuesta">
+        <h2>Tu respuesta, mi cielo 💖</h2>
+        <textarea id="mensaje" placeholder="Escribe aquí lo que sientes..."></textarea>
+        <button onclick="enviarMensaje()">Responder con amor ❤️</button>
+    </div>
+
+    <script>
+        function enviarMensaje() {
+            let texto = document.getElementById("mensaje").value;
+            let numero = "573017931440"; 
+            let url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+</html>
